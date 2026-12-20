@@ -13,7 +13,16 @@ To write a Python program that defines a function which accepts two values and r
 ## 🧾 Program
 
 Add code Here
+def result(a, b):
+  print(a % b)
 
+
+a = int(input("Enter first integer: "))
+b = int(input("Enter second integer: "))
+result(a, b)
 ## Output
-
+Enter first integer: 17
+Enter second integer: 5
+2
 ## Result
+A Python function named result was defined to accept two integer arguments (a and b), compute their modulo using the % operator, and print the remainder (2 for 17 % 5).
